@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR3a0023/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3a0023/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太極圖說述解
+  date: '2015-08-24 22:57:44.508643'
+  source:
+    repository: kanripo
+    path: KR3a0023
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3a0023_000-WYG.yaml, hash: 'sha256:e7aab4901928c4b9cb02d4f5a3af32ce2a533de7bbdec0d8716a6a1a6c3421d2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3a0023_000-WYG.markers.yaml, hash: 'sha256:991cf363c319900b2f9dc22edaec60a5f9cf0655b493a81e6da09e0132a65217'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3a0023_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 465
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3a0023_WYG_000-3a
+    span:
+    - body
+    - 465
+    - 1531
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3a0023_WYG_000-7a
+    span:
+    - body
+    - 1531
+    - 7310
+  label: 太極圖説述解
+  type: section
+  level: 1
+hash: sha256:7b0592856d5718800aa36ae0de5bbb13742d616e3d8e78c817fa212ccb7ec530
