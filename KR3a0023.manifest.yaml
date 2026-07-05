@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3a0023_000.yaml, hash: 'sha256:382b00c98993d874785d546dbfa571c4ae3a005f9fade5e2230a8ae45b48b3a4'}
+  - {seq: 0, filename: KR3a0023_000.yaml, hash: 'sha256:f370527739183d47f98e8bfe7879eb6515d0c4cbc8506adefbc9aef6b0313814'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:80b1c816843eb314929fbcbc1911f33be9fc27f5ac3dda09aace6b6ae3a2d5ca'}
+  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:d4e1fe093f4268828835c806b83b171090c5b867382a4caf6aa6a6228a2d1e8a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,7 +54,4 @@ table_of_contents:
   label: 太極圖説述解
   type: section
   level: 1
-hash: sha256:6ddf11c9c0453018cf04810777f2d2c55dd4247c107d58ef84180dceee2b8c7f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:997957426d6c0f4a3c796d6ff405368f99947614719d1883fe9495e4dcda7347
