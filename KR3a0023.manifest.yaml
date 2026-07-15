@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3a0023/v1
 canonical_location: https://kanripo.org/bkk/KR3a0023/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 太極圖說述解
   date: '2015-08-24 22:57:44.508643'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3a0023_000.yaml, hash: 'sha256:f370527739183d47f98e8bfe7879eb6515d0c4cbc8506adefbc9aef6b0313814'}
+  - {seq: 0, filename: KR3a0023_000.yaml, hash: 'sha256:ed4df74af71a41845ae995b42ee8e8ed976e6dc77270805912a834b4f7d405de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:d4e1fe093f4268828835c806b83b171090c5b867382a4caf6aa6a6228a2d1e8a'}
+  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:1995703b66b22c640849555978405f16bb9c104d7bb61d4bacd1ec90bcb67b3c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,4 +54,7 @@ table_of_contents:
   label: 太極圖説述解
   type: section
   level: 1
-hash: sha256:997957426d6c0f4a3c796d6ff405368f99947614719d1883fe9495e4dcda7347
+hash: sha256:1d22eb15acd7a99e21f58cfb35b4ae7d6eec3035daffea7929e2a676125a11f8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
