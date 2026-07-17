@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3a0023_000.yaml, hash: 'sha256:ed4df74af71a41845ae995b42ee8e8ed976e6dc77270805912a834b4f7d405de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:1995703b66b22c640849555978405f16bb9c104d7bb61d4bacd1ec90bcb67b3c'}
+  - {seq: 0, role: markers, filename: assets/KR3a0023_000.markers.yaml, hash: 'sha256:8648ac5540cd75fc77e14db737676ab26ff01a27d3989e46626be90700667d80'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,7 +54,7 @@ table_of_contents:
   label: 太極圖説述解
   type: section
   level: 1
-hash: sha256:1d22eb15acd7a99e21f58cfb35b4ae7d6eec3035daffea7929e2a676125a11f8
+hash: sha256:805e0a52f8a42e1a47a00b36fe8724f2a956876eb263ac1767f3d558948b5463
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

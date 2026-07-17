@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3a0023_000-WYG.yaml, hash: 'sha256:e7aab4901928c4b9cb02d4f5a3af32ce2a533de7bbdec0d8716a6a1a6c3421d2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0023_000-WYG.markers.yaml, hash: 'sha256:991cf363c319900b2f9dc22edaec60a5f9cf0655b493a81e6da09e0132a65217'}
+  - {seq: 0, role: markers, filename: assets/KR3a0023_000-WYG.markers.yaml, hash: 'sha256:66e4976f0fbc7df8b0c8418e599505e13699cda35211e6448da823870c51bb8f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -51,4 +51,4 @@ table_of_contents:
   label: 太極圖説述解
   type: section
   level: 1
-hash: sha256:7b0592856d5718800aa36ae0de5bbb13742d616e3d8e78c817fa212ccb7ec530
+hash: sha256:a05220de7c731012466f6a57359cde2c03c72d9181740f78f190a1fb5c00bcc9
